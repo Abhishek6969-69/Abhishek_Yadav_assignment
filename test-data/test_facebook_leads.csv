@@ -1,0 +1,8 @@
+full_name,email_address,phone_number,ad_name,campaign_name,created_time,platform,city,custom_field_1,custom_field_2
+Amit Sharma,amit.sharma@gmail.com,+919876543201,Mumbai Property Ad,Real Estate Campaign Q2,2026-06-01T10:30:00+0530,facebook,Mumbai,Looking for 2BHK,Budget 50-70L
+Neha Gupta,neha.gupta@yahoo.com,+919876543202,Bangalore Villa Ad,Premium Properties,2026-06-02T11:15:00+0530,facebook,Bangalore,Interested in villa,Ready to move
+Vikram Singh,,+919876543203,Delhi Plot Ad,Land Investment,2026-06-03T09:45:00+0530,facebook,Delhi,Want plot near metro,
+Anita Desai,anita.desai@outlook.com,,Pune Apartment Ad,Affordable Housing,2026-06-04T14:00:00+0530,facebook,Pune,Need 3BHK,Family of 5
+,no_name@test.com,+919876543205,Hyderabad Commercial,Office Space Campaign,2026-06-05T16:30:00+0530,facebook,Hyderabad,,
+Rohit Mehra,rohit1@mail.com;rohit2@backup.com,+919876543206,Goa Beach Property,Vacation Homes,2026-06-06T12:00:00+0530,facebook,Goa,Investment purpose,Second home
+No Contact Person,,,,General Inquiry,2026-06-07T08:00:00+0530,facebook,Chennai,Just browsing,
