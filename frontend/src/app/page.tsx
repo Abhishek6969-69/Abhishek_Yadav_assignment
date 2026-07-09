@@ -74,7 +74,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-bg-primary flex flex-col">
       {/* Header */}
-      <header className="flex justify-between items-center px-8 py-4 max-md:px-4 max-md:py-3 border-b border-border-main bg-white/80 dark:bg-[#1a1a1a]/80 sticky top-0 z-50 backdrop-blur-[12px]">
+      <header className="flex justify-between items-center px-8 py-4 max-md:px-4 max-md:py-3 border-b border-border-main bg-bg-card/80 sticky top-0 z-50 backdrop-blur-[12px]">
         <div className="flex items-center gap-2.5 no-underline">
           <div className="w-9 h-9 bg-gradient-to-br from-accent to-accent-hover rounded-sm flex items-center justify-center text-white shadow-[0_2px_8px_var(--accent-glow)]">
             <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
