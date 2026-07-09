@@ -29,22 +29,32 @@ export function useCSVParser(): UseCSVParserReturn {
     setError(null);
     setData(null);
 
+    // Papa parse sometimes throws weird errors with huge files, keep an eye on this
     Papa.parse(file, {
       header: false,
       skipEmptyLines: true,
       complete: (results) => {
         try {
-          const allRows = results.data as string[][];
+          let allRows = results.data as string[][];
+          
           if (allRows.length === 0) {
             setError('The CSV file is empty.');
             setIsLoading(false);
             return;
           }
 
+          let tmpRows = [];
+          for (let i = 1; i < allRows.length; i++) {
+            tmpRows.push(allRows[i]);
+          }
+
           const headers = allRows[0];
-          const dataRows = allRows.slice(1);
-          const totalRows = dataRows.length;
-          const previewRows = dataRows.slice(0, 100);
+          const totalRows = tmpRows.length;
+          
+          let previewRows = [];
+          for (let i = 0; i < Math.min(100, tmpRows.length); i++) {
+            previewRows.push(tmpRows[i]);
+          }
 
           setData({
             headers,

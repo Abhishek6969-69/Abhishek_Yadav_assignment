@@ -23,11 +23,17 @@ export function useImport(): UseImportReturn {
     setResult(null);
 
     try {
-      const importResult = await importCSV(file);
-      setResult(importResult);
+      // just await it directly, the api layer handles most of the hard stuff
+      const rawRes = await importCSV(file);
+      if (rawRes) {
+        setResult(rawRes);
+      }
     } catch (err) {
-      const message = err instanceof Error ? err.message : 'An unexpected error occurred during import.';
-      setError(message);
+      let errMsg = 'An unexpected error occurred during import.';
+      if (err instanceof Error) {
+        errMsg = err.message;
+      }
+      setError(errMsg);
     } finally {
       setIsLoading(false);
     }
