@@ -1,10 +1,10 @@
 # GrowEasy AI-Powered CSV Importer
 
-A full-stack, production-ready application that allows users to upload any CSV file and uses AI (Google Gemini) to intelligently extract and map CRM lead information into the GrowEasy format, regardless of the original column names, layout, or structure.
+A full-stack, production-ready application that allows users to upload any CSV file and uses AI (Groq API) to intelligently extract and map CRM lead information into the GrowEasy format, regardless of the original column names, layout, or structure.
 
 ## Features
 
-- **AI-Powered Extraction:** Uses Gemini 2.0 Flash to map unstructured CSV data to 15 specific CRM fields.
+- **AI-Powered Extraction:** Uses Groq to rapidly map unstructured CSV data to 15 specific CRM fields.
 - **Intelligent Batching:** Processes data in batches (default: 20 records) with exponential backoff retries to respect API rate limits.
 - **Modern Next.js Frontend:** Built with Next.js App Router, React, and CSS Modules.
 - **Premium UI/UX:** Responsive design, dark mode support, drag-and-drop file upload, micro-animations, and glassmorphism effects, inspired by the GrowEasy design system.
@@ -16,14 +16,14 @@ A full-stack, production-ready application that allows users to upload any CSV f
 ## Tech Stack
 
 - **Frontend:** Next.js (App Router), TypeScript, CSS Modules, PapaParse, TanStack Virtual
-- **Backend:** Node.js, Express, TypeScript, Multer, `csv-parse`, Google Generative AI SDK, Vitest
+- **Backend:** Node.js, Express, TypeScript, Multer, `csv-parse`, Groq SDK, Vitest
 - **Infrastructure:** Docker, Docker Compose
 
 ## Prerequisites
 
 - Node.js 20+
 - Docker & Docker Compose (optional, for containerized execution)
-- A Google Gemini API Key. You can get a free one at [Google AI Studio](https://aistudio.google.com/).
+- A Groq API Key. You can get one at [Groq Console](https://console.groq.com/).
 
 ## Getting Started
 
@@ -34,7 +34,7 @@ Copy the example environment file and add your API key:
 ```bash
 cp .env.example .env
 ```
-Edit `.env` and insert your Gemini API Key:
+Edit `.env` and insert your Groq API Key:
 ```env
 GROQ_API_KEY=your_actual_api_key_here
 ```
