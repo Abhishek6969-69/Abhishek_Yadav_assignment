@@ -36,7 +36,7 @@ cp .env.example .env
 ```
 Edit `.env` and insert your Gemini API Key:
 ```env
-GEMINI_API_KEY=your_actual_api_key_here
+GROQ_API_KEY=your_actual_api_key_here
 ```
 
 ### 2. Running with Docker Compose (Recommended)
